@@ -1,0 +1,14 @@
+# Firebase service account keys
+/admin-scripts/serviceAccountKey.json
+admin-scripts/*.json
+
+# iOS Google config
+ios/Runner/GoogleService-Info.plist
+
+# Flutter / macOS / IDE noise
+.DS_Store
+build/
+ios/Pods/
+ios/Runner.xcworkspace/
+*.xcworkspace
+*.xcuserstate
